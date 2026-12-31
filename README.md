@@ -1,0 +1,1 @@
+Extracts HAR timing and thermal sensor snapshots from git diff stdin, sorts keys deterministically, and prints a compact JSON summary.
