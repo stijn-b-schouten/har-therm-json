@@ -1,0 +1,8 @@
+*.orig
+.env.*.local
+.pytest_cache/
+.env
+.direnv/
+node_modules/
+dist/
+.DS_Store
